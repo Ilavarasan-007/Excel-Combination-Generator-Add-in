@@ -10,7 +10,7 @@ Supports single and multiple input lists using the mathematical nCr method. Incl
 
 Follow the visual instructions below to install the COMBO Add-in in Microsoft Excel.
 
-![Excel COMBO Add-in Installation Guide] (./installation-guide.png)
+![Excel COMBO Add-in Installation Guide](./installation-guide.png)
 
 Installation Steps
 
@@ -46,7 +46,7 @@ How to View the VBA Code
 
 Follow the visual guide below to view, download and import the VBA source code into Excel.
 
-"VBA Source Code Installation Guide" (./vba-source-guide.png)
+![VBA Source Code Installation Guide](./vba-source-guide.png)
 
 How to Import VBA Code into Excel
 
