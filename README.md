@@ -12,7 +12,7 @@ Follow the visual instructions below to install the COMBO Add-in in Microsoft Ex
 
 ![Excel COMBO Add-in Installation Guide](./installation-guide.png)
 
-Installation Steps
+**Installation Steps**
 
 1. Download "ComboAddin.xlam" from this repository.
 2. Open Microsoft Excel Desktop.
@@ -33,7 +33,7 @@ Source file: "ComboAddin_Source.bas"
 
 You can view the complete VBA code directly on GitHub without downloading it.
 
-How to View the VBA Code
+**How to View the VBA Code**
 
 1. Open "ComboAddin_Source.bas" in this repository.
 2. GitHub will display the readable VBA source code.
@@ -48,7 +48,7 @@ Follow the visual guide below to view, download and import the VBA source code i
 
 ![VBA Source Code Installation Guide](./vba-source-guide.png)
 
-How to Import VBA Code into Excel
+**How to Import VBA Code into Excel**
 
 1. Open Microsoft Excel Desktop.
 2. Press "Alt + F11" to open the VBA Editor.
@@ -59,7 +59,56 @@ How to Import VBA Code into Excel
 Note: The ".bas" file contains the readable VBA source code, while the ".xlam" file is the ready-to-use Excel Add-in.
 
 ---
+.
 
+**📝 4. Usage Examples**
+
+**Example 1: Single Input List**
+
+Formula:
+
+=COMBO(A1:A4,2)
+
+**Input:**
+
+Items
+
+Apple
+
+Banana
+
+Orange
+
+Mango
+
+**Output:**
+
+Apple-Banana
+
+Apple-Orange
+
+Apple-Mango
+
+Banana-Orange
+
+Banana-Mango
+
+Orange-Mango
+
+**Example 2: Multiple Input Lists**
+
+The function also supports multiple input ranges.
+
+Formula:
+
+=COMBO(A1:A4,B1:B3,2)
+
+The final argument specifies the total number of items in each combination.
+
+The function generates combinations across the supplied lists according to its allocation rules.
+
+---
+.
  **📜 License**
 
 This project is licensed under the MIT License.
@@ -69,7 +118,7 @@ You are free to use, copy, modify, merge, publish, distribute, sublicense and se
 See the "LICENSE" file for details.
 
 ---
-
+.
 **Thought and Execution**
 
 **Ilavarasan with the help of Gemini**
