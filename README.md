@@ -1,4 +1,4 @@
-Excel Combination Generator Add-in
+ **Excel Combination Generator Add-in**
 
 An Excel VBA add-in that generates and lists all possible combinations of selected items, rather than just calculating the number of combinations.
 
@@ -6,7 +6,7 @@ Supports single and multiple input lists using the mathematical nCr method. Incl
 
 ---
 
-🛠️ 1. Excel Add-in Installation Guide
+**🛠️ 1. Excel Add-in Installation Guide**
 
 Follow the visual instructions below to install the COMBO Add-in in Microsoft Excel.
 
@@ -25,7 +25,7 @@ Installation Steps
 
 ---
 
-💻 2. VBA Source Code
+**💻 2. VBA Source Code**
 
 The complete VBA source code is included in this repository.
 
@@ -42,7 +42,7 @@ How to View the VBA Code
 
 ---
 
-📘 3. VBA Source Code Installation Guide
+**📘 3. VBA Source Code Installation Guide**
 
 Follow the visual guide below to view, download and import the VBA source code into Excel.
 
@@ -60,7 +60,7 @@ Note: The ".bas" file contains the readable VBA source code, while the ".xlam" f
 
 ---
 
-📜 License
+ **📜 License**
 
 This project is licensed under the MIT License.
 
@@ -70,6 +70,6 @@ See the "LICENSE" file for details.
 
 ---
 
-Thought and Execution
+**Thought and Execution**
 
-Ilavarasan with the help of Gemini
+**Ilavarasan with the help of Gemini**
